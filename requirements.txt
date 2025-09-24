@@ -1,0 +1,37 @@
+# Core Dependencies
+numpy==1.24.3
+pandas==2.0.2
+scikit-learn==1.2.2
+networkx==3.1
+
+# AI/ML
+transformers==4.30.2
+torch==2.0.1
+sentence-transformers==2.2.2
+openai==0.28.0
+langchain==0.0.267
+
+# Web Framework
+flask==2.3.2
+flask-cors==4.0.0
+flask-sqlalchemy==3.0.5
+alembic==1.11.3
+flask-migrate==4.0.4
+psycopg2-binary==2.9.7
+python-jose==3.3.0
+python-dotenv==1.0.0
+
+# Database
+sqlalchemy==2.0.20
+psycopg2-binary==2.9.7
+
+# Frontend
+streamlit==1.25.0
+streamlit-chat==0.1.1
+
+# Utilities
+python-dotenv==1.0.0
+matplotlib==3.7.1
+pytest==7.3.1
+black==23.3.0
+isort==5.12.0
